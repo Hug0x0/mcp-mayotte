@@ -1,6 +1,6 @@
 {
   "name": "mcp-mayotte",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Hug0x0/mcp-mayotte",
   "description": "MCP server for Mayotte public data, vigilance, administrative references, and local risk discovery.",
   "type": "module",
