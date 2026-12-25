@@ -5,7 +5,7 @@
   "mcpServers": {
     "mayotte": {
       "command": "npx",
-      "args": ["mcp-mayotte"]
+      "args": ["-y", "mcp-mayotte"]
     }
   }
 }

@@ -22,6 +22,14 @@ Mayotte-focused public-data discovery: communes, vigilance, risks, population, a
 
 ## Install
 
+Requires Node.js 20+.
+
+```bash
+claude mcp add mayotte -- npx -y mcp-mayotte
+```
+
+From source:
+
 ```bash
 npm install
 npm run build
@@ -36,7 +44,7 @@ npm run dev
   "mcpServers": {
     "mayotte": {
       "command": "npx",
-      "args": ["mcp-mayotte"]
+      "args": ["-y", "mcp-mayotte"]
     }
   }
 }
